@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>8. fejezet: Az elhagyatott kert és a bűvös öntözőkanna</h1>
+
+    <p>A reggel csendesen indult, de a varázstáska mélyéről halk csobogás hallatszott. Zsebi izgatottan nyúlt bele, és egy kicsi, ezüstszínű öntözőkannát húzott elő, amelynek az oldalán apró, domború virágok díszelegtek.</p>
+    <p>– Egy öntözőkanna? – kérdezte Okoska, miközben a szenzorait a táska felé fordította. – A tartálya üresnek tűnik, és a súlya is minimális. Vajon hogyan működik víz nélkül?</p>
+    <p>Lili, a kismadár, egy közeli bokorról repült le hozzájuk. – Zsebi! Gyorsan gyertek az utca végén lévő régi házhoz! – csiripelte sietősen. – Annus néni kertje teljesen kiszáradt, mióta beteg volt, és nem tudott gondoskodni róla. A virágok kókadoznak, és a kismadaraknak sincs már hová fészkelniük.</p>
+    <p>Zsebi és Okoska azonnal a régi házhoz siettek. A kert valóban szomorú látványt nyújtott: a föld kirepedezett, a rózsák feje lecsüngött, és a fű is sárgás volt. Annus néni az ablakban ült, és sóhajtva nézte az egykor virágzó birodalmát.</p>
+    <p>Zsebi felemelte az ezüst öntözőkannát. Bár üresnek látszott, ahogy megdöntötte a kókadozó virágok felett, nem víz, hanem csillogó, aranyló pára kezdett hullani belőle.</p>
+    <p>– Ez nem víz, ez életerő! – ámult el Okoska. – Figyeld csak, Zsebi!</p>
+    <p>Ahogy az arany pára elérte a földet, a kirepedezett talaj kisimult. A rózsák kiegyenesedtek és még mélyebb vörösben kezdtek tündökölni, mint valaha. De a legkülönösebb az volt, hogy ahol a pára földet ért, ott pillanatok alatt új, színes vadvirágok bújtak elő.</p>
+<img src="zs08.jpg" alt="Az elhagyatott kert és a bűvös öntözőkanna" class="story-image">
+    <p>Zsebi körbejárta a kertet, és minden ágyásra szórt a bűvös párából. Okoska közben segített kigazolni a járdaszegélyeket a kis robotkarjaival. Annus néni kijött a teraszra, és el sem hitte, amit lát. – Ó, édes kisfiam! – mondta könnyes szemmel. – Visszahoztátok a kertembe az életet és a reményt.</p>
+    <p>Zsebi mosolyogva nézett körül a megújult kertben. Megtanulta, hogy a gondoskodás és egy kis varázslat még a legfáradtabb dolgokat is újra élettel töltheti meg.</p>
+
+
+    <div class="navigation">
+        <a href="07.html" class="nav-button">Előző fejezet</a>
+        <a href="09.html" class="nav-button">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 8. rész
+</footer>
+
+</body>
+</html>

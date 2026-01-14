@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>7. fejezet: A felhős égbolt és a bűvös sárkány</h1>
+
+    <p>Ezen a reggelen a szél kicsit erősebben fújt, és szürke, bolyhos felhők úsztak az égen. Zsebi érezte, hogy a varázstáska ma valami olyat ad neki, amihez szüksége lesz az egyensúlyára. Belenyúlt, és egy hosszú, szivárványszínű zsinórt húzott elő, aminek a végén egy apró, összecsukott papírsárkány pihent.</p>
+    <p>– Egy sárkány? – pittyegte Okoska, miközben a szélsebességet mérte. – A légáramlatok ma tökéletesek a repítéshez, de kinek segíthet egy játék?</p>
+    <p>Lili a széllel dacolva érkezett meg: – Zsebi! A dombtetőn Marci, a kisfiú nagyon szomorú. Épített egy hatalmas sárkányt, de az belegabalyodott az öreg tölgyfa legmagasabb ágaiba, és most nem tudja lehozni.</p>
+    <p>Zsebi és Okoska felszaladtak a Szélfútta Dombaljára. Marci ott állt a fa alatt, és könnyes szemmel nézte a magasban himbálózó, szakadt sárkányát. – Soha nem fog többé repülni – csuklott el a hangja.</p>
+    <p>Zsebi elővette a táskából a kis papírsárkányt. Ahogy kinyitotta, az nem maradt kicsi: a szél belekapott, és a sárkány növekedni kezdett, mígnem olyan fényesen ragyogott, mint egy darabka szivárvány. – Figyelj, Marci! – mondta Zsebi. – Ez a sárkány nem csak repülni tud, hanem segíteni is!</p>
+    <p>Zsebi elengedte a zsinórt, és a bűvös sárkány – Okoska irányításával, aki pontos számításokat végzett a röppályáról – kecsesen felszállt. Úgy keringett az öreg tölgy körül, mint egy táncos, majd a farkincájával óvatosan „megcsiklandozta” a beszorult sárkányt. A varázslat hatására az ágak megmozdultak, és Marci sárkánya puhán, mint egy tollpihe, lehullott a fűbe – sértetlenül!</p>
+    <p>De a varázslat itt nem állt meg. Zsebi odaadta a szivárványos zsinórt Marcinak. – Most repítsük együtt!</p>
+    <p>Ahogy a két sárkány egyszerre szállt fel az égbe, a szürke felhők szétnyíltak, és a napfény megvilágította a dombot. Marci arca felragyogott. Megtanulta, hogy ha valami elveszettnek tűnik, egy kis segítséggel és összefogással minden újra szárnyalhat.</p>
+
+<img src="zs07.jpg" alt="A felhős égbolt és a bűvös sárkány" class="story-image">
+
+    <div class="navigation">
+        <a href="06.html" class="nav-button">Előző fejezet</a>
+        <a href="08.html" class="nav-button">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 7. rész
+</footer>
+
+</body>
+</html>

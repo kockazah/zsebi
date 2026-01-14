@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>10. fejezet: Az arany iránytű és a hazaút</h1>
+
+    <p>Zsebi utoljára nyúlt bele a táskába. A hátizsák most nem pulzált, nem villódzott, hanem meleg, állandó fényt árasztott. A mackó egy csillogó arany iránytűt emelt ki belőle, amelynek a mutatója nem észak felé, hanem egyenesen a szív irányába mutatott.</p>
+    <p>– Egy iránytű? – jegyezte meg Okoska, miközben GPS-koordinátákat kezdett számolni. – A térképem szerint minden fontos helyszínt bejártunk a városban. Nincs több ismeretlen pont.</p>
+    <p>Ekkor Lili, a kismadár, halkan szállt le Zsebi vállára. – Zsebi, nézz körül! – suttogta. – Mindenki itt van.</p>
+    <p>A főtéren, a csillogó szökőkút mellett összegyűlt mindenki, akin az elmúlt napokban segítettek: Morgó bácsi a fuvolájával, Klára néni a könyvtárból, Marci a sárkányával és Annus néni a virágaival. Egy hatalmas ünnepséget rendeztek Zsebi és Okoska tiszteletére.</p>
+    <p>– Köszönjük, hogy megmutattad nekünk: a varázslat nem csak a tárgyakban van, hanem bennünk is! – mondta Morgó bácsi.</p>
+    <p>Zsebi ekkor az iránytűre nézett. A mutató lassan forogni kezdett, majd egy fényes utat mutatott, ami az erdőn túl, az otthona felé vezetett. – Itt az idő, Okoska – mondta Zsebi kicsit szomorúan, de hálával a szívében. – A feladatunkat elvégeztük.</p>
+    <p>Okoska a kis fémszívére tette a kezét. – Az adatok elemzése után kijelenthetem: a barátság a legerősebb energiaforrás, amit valaha mértem. Készen állok a hazatérésre.</p>
+    <p>Búcsút vettek mindenkitől, és elindultak az arany iránytű által mutatott úton. Ahogy kiléptek a város határából, a varázstáska hirtelen könnyű lett, és a tárgyak – a nagyító, az ecset, az iránytű – apró fénylő csillagokká váltak, majd visszaszálltak a táska mélyére, várva a következő kalandot.</p>
+    <p>Zsebi és Okoska együtt sétáltak hazafelé a naplementében. Tudták, hogy bár a tárgyak pihennek, ők ketten bármikor képesek lesznek újra varázsolni – elég hozzá egy kis kedvesség, odafigyelés és a közös munka ereje.</p>
+
+<h2>Vége</h2>
+
+<img src="zs12.jpg" alt="Az arany iránytű és a hazaút" class="story-image">
+
+    <div class="navigation">
+        <a href="09.html" class="nav-button">Előző fejezet</a>
+        <a href="#" class="nav-button disabled">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 10. rész
+</footer>
+
+</body>
+</html>

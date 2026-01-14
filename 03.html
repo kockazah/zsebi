@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>3. fejezet: Az elveszett árnyék és a bűvös lámpás</h1>
+
+    <p>A toronyból kiszűrődő dallam még estére is belengte a várost. Zsebi és Okoska fáradtan, de boldogan tértek haza. Ám aznap éjjel a varázstáska nem várta meg a reggelt: halkan vibrálni kezdett az ágy végében.</p>
+    <p>Zsebi álmélkodva ült fel. Belenyúlt a táskába, és egy kicsi, ódon viharlámpást húzott elő. A lámpás nem égett, de a benne lévő üveg búrája szivárványszínben játszott. – Okoska, ébredj! A táska azt mondja, dolgunk van – suttogta Zsebi.</p>
+    <p>A robotkutya azonnal éber üzemmódba kapcsolt. Ahogy kiléptek a házból, a Hold ezüstös fénye vonta be az utcákat. Hirtelen egy kétségbeesett alakot láttak a park hídjánál: Morgó bácsi, a borz volt az, de most egyáltalán nem tűnt mogorvának, inkább rémültnek. – Zsebi! Okoska! Segítsetek! – kiáltotta. – Elvesztettem az árnyékomat! Itt hagytam a padon, amíg elszunnyadtam, és most nem találom!</p>
+    <p>Okoska elemezni kezdte a helyzetet. – Hiba a rendszerben. Az árnyékok nem szoktak csak úgy elvándorolni... hacsak nem történt valami rendkívüli.</p>
+    <p>Zsebi felemelte a lámpást. Abban a pillanatban, ahogy meggyújtotta, a lámpás nem hétköznapi fényt árasztott, hanem láthatóvá tette a láthatatlant. A fénycsóva mentén apró, sötét lábnyomokat láttak a füvön, amik a közeli Suttogó Erdő felé vezettek.</p>
+<img src="zs03.jpg" alt="Az elveszett árnyék és a bűvös lámpás" class="story-image">    
+<p>– Kövessük a nyomokat! – intett Zsebi. A kaland most vált igazán rejtelmessé. Az erdő fái között különös, halk kuncogást hallottak. A lámpás fénye egy öreg tölgyfa tövére esett, ahol Morgó bácsi árnyéka éppen egy csapat kósza szentjánosbogárral fogócskázott. Az árnyék is csak játszani akart, mert Morgó bácsi napközben túl sokat ült egy helyben.</p>
+    <p>Zsebi nem ijesztette meg az árnyékot. Letette a lámpást a földre, és kedvesen megszólalt: – Gyere vissza, kérlek! Morgó bácsinak szüksége van rád, és ígérem, holnap elviszünk titeket a dombra sárkányt eregeteni, ahol nagyokat futhatsz a napfényben!</p>
+    <p>Az árnyék megállt, mintha gondolkodna, majd engedelmesen visszasuhant Morgó bácsi talpa alá. A borz szemei könnyesek lettek az örömtől. – Köszönöm, fiúk! Megígérem, többet fogok mozogni és játszani – mondta hálásan.</p>
+    <p>Ahogy a nap első sugarai megjelentek az égen, Zsebi érezte, hogy a jócselekedet nemcsak másoknak, hanem neki is erőt ad.</p>
+    <div class="navigation">
+        <a href="02.html" class="nav-button">Előző fejezet</a>
+        <a href="04.html" class="nav-button">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 3. rész
+</footer>
+
+</body>
+</html>

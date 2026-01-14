@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>4. fejezet: A néma szökőkút és a szivárványos ecset</h1>
+
+    <p>A tegnapi éjszakai kaland után Zsebi és Okoska későn ébredtek. A nap már magasan járt, amikor a kis mackó végre belenézett a varázstáskába. Ezúttal egy puha, széles végű ecsetet talált benne, aminek a szőre ezüstösen csillogott.</p>
+    <p>– Egy ecset? De hiszen nincs is festékünk! – állapította meg Okoska, miközben kiszámolta, hogy az ecset mérete pontosan 12 centiméter. – Lehet, hogy ehhez nem is kell festék – tűnődött Zsebi. – Nézzük meg a főteret, Lili azt mondta, ott valami nagy dolog készül!</p>
+    <p>A főtéren egy hatalmas, régi kő szökőkút állt. Régen ez volt a város büszkesége, de mára megkopott, szürke lett, és a víz sem csobogott már benne. A gyerekek szomorúan kerülgették a poros medencét. – Olyan barátságtalan így minden – mondta Lili, aki egy közeli szobor fejére telepedett.</p>
+    <p>Zsebi odalépett a kúthoz. Ahogy az ezüstös ecsettel véletlenül hozzáért a szürke kőhöz, valami varázslatos történt: ahol az ecset elhaladt, ott nem festék jelent meg, hanem visszatért a kő eredeti, ragyogó színe, és apró, világító virágminták kezdtek kúszni a peremén.</p>
+    <p>– Ez egy szín-visszaadó ecset! – kiáltott fel Okoska. – De a kút túl nagy egyedül neked, Zsebi. A hatékonyságunk így csak 5 százalékos.</p>
+    <p>Zsebi körülnézett a téren lévő gyerekeken. – Segítetek? Ha mindannyian hozzáérünk a kúthoz, és arra gondolunk, milyen szép volt régen, a varázslat erősebb lesz!</p>
+    <p>A gyerekek odaszaladtak. Aki nem érte fel, azt Morgó bácsi emelte a magasba. Mindenki segített: volt, aki csak a kezével simította meg a követ, volt, aki Okoska segítségével a magasabb részeket is elérte. Ahogy összefogtak, az ecset fénye felerősödött. Egy hatalmas villanás után a kút újra régi fényében tündökölt, és a víz – mintha csak énekelne – vidáman felszökött a magasba, szivárványt rajzolva az égre.</p>
+    <p>– Sikerült! Együtt sikerült! – ujjongtak a gyerekek. Zsebi mosolyogva nézte a csillogó vizet. Megértette: a varázslat akkor a legerősebb, ha megosztjuk másokkal.</p>
+
+<img src="zs04.jpg" alt="Az elveszett árnyék és a bűvös lámpás" class="story-image">    
+    <div class="navigation">
+        <a href="03.html" class="nav-button">Előző fejezet</a>
+        <a href="05.html" class="nav-button">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 4. rész
+</footer>
+
+</body>
+</html>

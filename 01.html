@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1. fejezet - Zsebi és Okoska</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-overlay: rgba(255, 249, 240, 0.92);
+            --text-color: #333333;
+            --accent-color: #ff9a9e;
+            --secondary-color: #7d6b63;
+        }
+
+        body {
+            font-family: 'Lora', serif; 
+            background-image: url('hatter.jpg');, 
+            linear-gradient(to bottom, #fff9f0, #fceabb);
+            background-attachment: fixed;
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #d57eeb;
+            font-weight: bold;
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.9rem;
+        }
+
+        main {
+            max-width: 750px;
+            width: 90%;
+            margin: 40px 0;
+            background: var(--bg-overlay);
+            padding: 50px;
+            border-radius: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        h1 {
+            font-family: 'Comfortaa', cursive;
+            color: #2d3436;
+            font-size: 2.2rem;
+            margin-top: 0;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            text-align: left; 
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 25px;
+            margin: 20px 0 40px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px dashed #eee;
+        }
+
+        .nav-button {
+            text-decoration: none;
+            padding: 12px 25px;
+            background: white;
+            color: var(--accent-color);
+            border: 2px solid var(--accent-color);
+            border-radius: 30px;
+            font-family: 'Comfortaa', cursive;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-button:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .nav-button.disabled {
+            border-color: #eee;
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        footer {
+            margin-bottom: 50px;
+            color: var(--secondary-color);
+            font-family: 'Comfortaa', cursive;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head><body>
+
+<header>
+    <a href="index.html" class="back-link">← Vissza a tartalomjegyzékhez</a>
+</header>
+
+<main>
+    <h1>1. fejezet: A fényes kavics és az új barát</h1>
+
+    <p>Zsebi, a kis mackó, egy napsütötte reggelen hatalmas ásítással ébredt. A szobájába besütött a nap, és megvilágította az ágya mellett lógó, puha, smaragdzöld hátizsákját. Ez nem egy közönséges táska volt: Zsebi minden reggel talált benne valami apróságot, ami segített neki abban, hogy aznap szebbé tegye a világot.</p>
+    <p>Zsebi izgatottan nyúlt a táskába. A mancsa valami hűvöset és simát érintett. Egy fényes, hófehér kavics volt az. – Vajon mire fogjuk ezt használni, Okoska? – kérdezte a mackó a szoba sarkában töltődő robotkutyustól.</p>
+    <p>Okoska szemei kéken villantak fel, farkincája pedig vidám zümmögéssel kezdett csóválni. – A rendszerem szerint a mai nap a „felfedezés” napja, Zsebi! Indulhatunk?</p>
+    <p>Ketten elindultak a közeli parkba. A fák levelei halkan suhogtak, a gyerekek pedig a játszótéren nevettek. Ahogy a tópartra értek, megláttak egy kisfiút, Benit, aki szomorúan ücsörgött a fűben. Előtte egy rajzlap hevert, de a ceruzája a földön hevert, ő pedig csak az üres papírt nézte.</p>
+    <p>– Szia, Beni! Miért lógatod az orrod? – kérdezte Zsebi kedvesen, és leült mellé a fűbe. – Szerettem volna valami különlegeset rajzolni az anyukámnak, de elfogytak az ötleteim – sóhajtott a kisfiú. – Minden olyan hétköznapi.</p>
+    <p>Zsebi ekkor eszébe jutott a táskájában rejlő kincs. Elővette a fényes, fehér kavicsot, és a napfény felé tartotta. A kavics úgy ragyogott, mintha egy kis darabka csillag lenne. – Nézd csak! – mondta Zsebi. – Ez a kavics messziről jött. Ha ráteszed a papírodra, talán elmeséli neked, merre járt.</p>
+    <p>Beni szeme felcsillant. Ahogy a fehér kavicsot a papír közepére tette, hirtelen eszébe jutott a téli hóesés, a csillogó jégcsapok és a fehér felhők. Lelkesen ragadott ceruzát, és rajzolni kezdett: egy hatalmas, hófödte hegyet, aminek a csúcsán ott ragyogott a fehér kavics.</p>
+    <p>– Köszönöm, Zsebi! Ez a legszebb ötlet a világon! – mondta Beni, és az arca felragyogott az örömtől. Okoska közben vidáman ugrándozott körülöttük. – Küldetés teljesítve! – jelentette ki a robotkutya. – A kedvesség szintje: 100%!</p>
+    <p>Zsebi elégedetten sóhajtott. Megtanulta, hogy néha egy egészen apró dolog – akár egy egyszerű kavics is – elég ahhoz, hogy valakinek visszaadjuk a jókedvét.</p>
+<img src="zs01.jpg" alt="A fényes kavics és az új barát" class="story-image">
+    <div class="navigation">
+        <a href="#" class="nav-button disabled">Előző fejezet</a>
+        <a href="02.html" class="nav-button">Következő fejezet</a>
+    </div>
+</main>
+
+<footer>
+    Zsebi és Okoska Kalandjai - 1. rész
+</footer>
+
+</body>
+</html>
